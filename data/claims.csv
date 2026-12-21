@@ -1,0 +1,16 @@
+claim_id,employee_id,department,category,amount,date
+C1001,E104,Sales,Travel,420.00,2026-11-03
+C1002,E104,Sales,Meals,62.50,2026-11-04
+C1003,E211,Marketing,Software,149.00,2026-11-05
+C1004,E211,Marketing,Meals,48.00,2026-11-06
+C1005,E318,Engineering,Equipment,1250.00,2026-11-07
+C1006,E318,Engineering,Meals,75.00,2026-11-10
+C1007,E142,Sales,Travel,610.00,2026-11-12
+C1008,E142,Sales,Meals,,2026-11-12
+C1009,E227,Marketing,Travel,300.00,2026-11-14
+C1010,E227,Marketing,Software,abc,2026-11-15
+C1011,E305,Engineering,Software,500.00,2026-11-17
+C1012,E305,Engineering,Travel,380.00,2026-11-18
+C1013,E119,Operations,Meals,40.00,2026-11-19
+C1014,E104,Sales,Meals,80.00,2026-11-20
+C1015,E211,Marketing,Equipment,900.00,2026-11-21

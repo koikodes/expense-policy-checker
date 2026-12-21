@@ -1,0 +1,11 @@
+department,category,limit
+Sales,Travel,500
+Sales,Meals,75
+Marketing,Software,200
+Marketing,Meals,60
+Marketing,Travel,400
+Marketing,Equipment,800
+Engineering,Equipment,1500
+Engineering,Meals,75
+Engineering,Software,400
+Engineering,Travel,450
